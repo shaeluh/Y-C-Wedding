@@ -93,7 +93,7 @@ function App() {
             <img
               src="/images/yc-logonobg.png"
               alt="Yobel and Crissha Wedding Logo"
-              className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+              className="h-16 w-16 object-contain sm:h-20 sm:w-20"
             />
           </a>
 
