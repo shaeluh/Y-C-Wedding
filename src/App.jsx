@@ -89,8 +89,12 @@ function App() {
       {/* NAVIGATION */}
       <nav className="fixed top-0 z-50 w-full border-b border-[#b59a6a]/20 bg-[#f5f1eb]/95 backdrop-blur-md">
         <div className="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-          <a href="#home" className="font-display text-lg tracking-[0.12em]">
-            Y <span className="text-[#ae925b]">&</span> C
+          <a href="#home" className="flex items-center">
+            <img
+              src="/images/yc-logonobg.png"
+              alt="Yobel and Crissha Wedding Logo"
+              className="h-12 w-12 object-contain sm:h-14 sm:w-14"
+            />
           </a>
 
           <div className="hidden items-center gap-7 md:flex">
