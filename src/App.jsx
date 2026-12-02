@@ -887,7 +887,7 @@ function App() {
 
         <div className="mx-auto w-full max-w-[280px] bg-white p-2">
           <img
-            src="/images/memories3.png"
+            src="/images/memories1.png"
             alt="Google Drive QR code for sharing wedding photos and videos"
             className="block h-auto w-full object-contain"
           />
